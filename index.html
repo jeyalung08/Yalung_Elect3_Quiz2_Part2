@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Web Development Quiz   </h1>
+    </header>
+
+    <main>
+        <!-- Landing Page -->
+        <section id="landing-section">
+            <p>Test your knowledge on basic web development! There are 5 multiple-choice questions. Click "Start Quiz" to begin.</p>
+            <button id="start-btn">Start Quiz</button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz-section" class="hidden">
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div id="question-container">
+                <h2 id="question-text"></h2>
+                <form id="answer-form">
+                    <label><input type="radio" name="answer" value="0"> <span id="option0"></span></label>
+                    <label><input type="radio" name="answer" value="1"> <span id="option1"></span></label>
+                    <label><input type="radio" name="answer" value="2"> <span id="option2"></span></label>
+                    <label><input type="radio" name="answer" value="3"> <span id="option3"></span></label>
+                </form>
+                <button id="submit-btn">Submit Answer</button>
+                <p id="feedback" class="feedback"></p>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result-section" class="hidden">
+            <h2>Your Score</h2>
+            <p id="score-text"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </section>
+    </main>
+</body>
+</html>
